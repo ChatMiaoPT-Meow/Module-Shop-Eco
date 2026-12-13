@@ -1,6 +1,16 @@
 # 变更记录
 
-遵循 [语义化版本](https://semver.org/lang/zh-CN/)。模组版本与 API 版本独立维护（当前模组 `2.7.2`，公共 API `1.5.0`）。
+遵循 [语义化版本](https://semver.org/lang/zh-CN/)。模组版本与 API 版本独立维护（当前模组 `2.7.3`，公共 API `1.5.0`）。
+
+## [2.7.3]
+
+构建产物：`Module-Shop-Eco-2.7.3-for-NeoForge-1.21.1.jar` 与 `module_shop_eco-2.7.3-api.jar`。
+
+### 修复
+
+- 同步标准版 1.8.5：进入 Skija 前提交 GUI、HUD 与共享缓冲，退出时对齐 GL 与 Blaze3D 状态并清深度，保护物品和 3D 人物绘制。
+- 六个 Skija 容器界面的槽位、手持物品和提示框，以及商店与弹窗的后续提示框，绘制期间临时关闭 ImmediatelyFast 的 `fast_buffer_upload`，提交缓冲后恢复原值。
+- Skija 绘制异常时也复位原版状态，API 包补齐渲染兼容类。
 
 ## [2.7.2]
 
